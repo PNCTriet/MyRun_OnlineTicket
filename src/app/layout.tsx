@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     title: "MY RUN 2026 - Sự kiện chạy bộ TP.HCM",
     description:
       "4 cự ly: 5KM, 10KM, 21KM, 42KM. Đăng ký sớm giảm giá! 15/06/2026 tại TP.HCM",
-    images: ["/images/hero_backround_ss3_alt1.svg"],
+    images: ["/images/ava_myrun.png"],
     creator: "@myrun2026",
   },
   robots: {
@@ -62,9 +62,9 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/favicon.ico",
+    icon: "/images/ava_myrun.png",
+    shortcut: "/images/ava_myrun.png",
+    apple: "/images/ava_myrun.png",
   },
   keywords: [
     "MY RUN",
