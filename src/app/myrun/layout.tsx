@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/hero_backround_ss3_alt1.svg",
+        url: "/images/ava_myrun.png",
         width: 1200,
         height: 630,
         alt: "MY RUN 2026",

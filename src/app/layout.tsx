@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     locale: "vi_VN",
     images: [
       {
-        url: "/images/hero_backround_ss3_alt1.svg",
+        url: "/images/ava_myrun.png",
         width: 1200,
         height: 630,
         alt: "MY RUN 2026 - Running Event TP.HCM",
