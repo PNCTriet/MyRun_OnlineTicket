@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
-import SimpleHeader from "../components/SimpleHeader";
+import SimpleHeader from "@/app/components/SimpleHeader";
 // import Footer from "../components/Footer";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";

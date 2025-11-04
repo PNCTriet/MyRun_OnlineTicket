@@ -1,12 +1,6 @@
-// import { redirect } from 'next/navigation';
-import { isSiteLaunched } from '../config/launch';
-import HomeClient from "./HomeClient";
+import { redirect } from 'next/navigation';
 
 export default function Page() {
-  // Check if site is launched on server-side
-  if (!isSiteLaunched()) {
-    //redirect('/launch');
-  }
-
-  return <HomeClient />;
+  // Redirect to MY RUN landing page
+  redirect('/myrun');
 }
